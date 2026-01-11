@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedGuide Dashboard - إضافة مندوب جديد</title>
+
+    <!-- Google Fonts - Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 RTL -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">
+            <h2 class="text-primary-custom fw-bold mb-1">MedGuide</h2>
+            <small class="text-muted">Dashboard Financial</small>
+        </div>
+
+        <nav class="nav flex-column mt-3">
+            <a class="nav-link" href="index.html">
+                <i class="bi bi-house-door icon"></i>
+                الرئيسية
+            </a>
+            <a class="nav-link" href="clients.html">
+                <i class="bi bi-people icon"></i>
+                العملاء
+            </a>
+            <a class="nav-link active" href="representatives.html">
+                <i class="bi bi-briefcase icon"></i>
+                المندوبين
+            </a>
+            <a class="nav-link" href="transactions.html">
+                <i class="bi bi-receipt icon"></i>
+                المعاملات
+            </a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="container-fluid" style="max-width: 1400px;">
+            <!-- Header -->
+            <div class="d-flex align-items-center gap-3 mb-4">
+                <a href="representatives.html" class="btn btn-light rounded-circle"
+                    style="width: 48px; height: 48px; padding: 0; display: flex; align-items: center; justify-content: center;">
+                    <i class="bi bi-arrow-right fs-5"></i>
+                </a>
+                <h1 class="fw-bold mb-0">إضافة مندوب جديد</h1>
+            </div>
+
+            <!-- Profile Card -->
+            <div class="card mb-4 glass-effect">
+                <div class="card-header bg-transparent border-0 pt-4">
+                    <div class="d-flex align-items-center gap-4">
+                        <div class="rounded-circle bg-secondary-custom d-flex align-items-center justify-content-center"
+                            style="width: 80px; height: 80px; border: 2px solid rgba(26, 157, 111, 0.2);">
+                            <span class="fs-3 fw-bold text-muted">Img</span>
+                        </div>
+                        <div class="flex-grow-1">
+                            <h2 class="fs-4 fw-bold mb-1" id="displayName">اسم المندوب</h2>
+                            <p class="text-muted mb-0" id="displayJobTitle">المسمى الوظيفي</p>
+                        </div>
+                        <div>
+                            <span class="badge bg-success px-3 py-2">نشط</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <form id="repForm">
+                        <!-- Main Fields Grid -->
+                        <div class="row g-4">
+                            <!-- Row 1 -->
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">كود</label>
+                                <input type="text" class="form-control rounded-xl" placeholder="Auto Generated" disabled
+                                    style="background-color: rgba(255,255,255,0.5);">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">المسمى الوظيفي</label>
+                                <input type="text" class="form-control rounded-xl bg-white" name="job_title"
+                                    id="job_title">
+                            </div>
+
+                            <!-- Row 2 -->
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">تاريخ الميلاد</label>
+                                <input type="date" class="form-control rounded-xl bg-white" name="birth_date">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">الحالة الاجتماعية</label>
+                                <input type="text" class="form-control rounded-xl bg-white" name="social_status"
+                                    placeholder="الحالة الاجتماعية">
+                            </div>
+
+                            <!-- Row 3 -->
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">رقم الهاتف</label>
+                                <input type="tel" class="form-control rounded-xl bg-white" name="phone" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">المحافظة</label>
+                                <input type="text" class="form-control rounded-xl bg-white" name="address">
+                            </div>
+
+                            <!-- Row 4 -->
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">المركز</label>
+                                <input type="text" class="form-control rounded-xl bg-white" name="region">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">الحي</label>
+                                <input type="text" class="form-control rounded-xl bg-white" name="address_details"
+                                    placeholder="العنوان بالتفصيل">
+                            </div>
+
+                            <!-- Row 5 -->
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">تاريخ استلام العمل</label>
+                                <input type="date" class="form-control rounded-xl bg-white" name="hiring_date">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">المؤهل</label>
+                                <input type="text" class="form-control rounded-xl bg-white" name="qualification">
+                            </div>
+                        </div>
+
+                        <!-- Target Section -->
+                        <div class="row g-4 mt-3 pt-4" style="border-top: 1px solid rgba(0,0,0,0.1);">
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">تيم ليدر</label>
+                                <input type="text" class="form-control rounded-xl bg-white" name="team_leader_name">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">تارجت</label>
+                                <input type="number" class="form-control rounded-xl bg-white" name="target_value">
+                            </div>
+                        </div>
+
+                        <!-- Name & Email (Required) -->
+                        <div class="row g-4 mt-3 pt-4" style="border-top: 1px solid rgba(0,0,0,0.1);">
+                            <div class="col-12">
+                                <label class="form-label fw-semibold">الاسم <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control rounded-xl bg-white" name="name" id="name"
+                                    required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-semibold">البريد الإلكتروني <span
+                                        class="text-danger">*</span></label>
+                                <input type="email" class="form-control rounded-xl bg-white" name="email" required>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="d-flex justify-content-end pt-5">
+                            <button type="submit" class="btn btn-primary-custom px-5 py-3 rounded-xl shadow-lg"
+                                style="min-width: 200px; font-size: 1.125rem;">
+                                حفظ البيانات
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="assets/js/main.js"></script>
+
+    <script>
+        // Update display name and job title as user types
+        document.getElementById('name').addEventListener('input', function () {
+            document.getElementById('displayName').textContent = this.value || 'اسم المندوب';
+        });
+
+        document.getElementById('job_title').addEventListener('input', function () {
+            document.getElementById('displayJobTitle').textContent = this.value || 'المسمى الوظيفي';
+        });
+
+        // Form submission
+        document.getElementById('repForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('تم حفظ بيانات المندوب بنجاح! ✅');
+            window.location.href = 'representatives.html';
+        });
+    </script>
+</body>
+
+</html>

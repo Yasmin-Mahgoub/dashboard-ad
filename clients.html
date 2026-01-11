@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedGuide Dashboard - العملاء</title>
+
+    <!-- Google Fonts - Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 RTL -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">
+            <h2 class="text-primary-custom fw-bold mb-1">MedGuide</h2>
+            <small class="text-muted">Dashboard Financial</small>
+        </div>
+
+        <nav class="nav flex-column mt-3">
+            <a class="nav-link" href="index.html">
+                <i class="bi bi-house-door icon"></i>
+                الرئيسية
+            </a>
+            <a class="nav-link active" href="clients.html">
+                <i class="bi bi-people icon"></i>
+                العملاء
+            </a>
+            <a class="nav-link" href="representatives.html">
+                <i class="bi bi-briefcase icon"></i>
+                المندوبين
+            </a>
+            <a class="nav-link" href="transactions.html">
+                <i class="bi bi-receipt icon"></i>
+                المعاملات
+            </a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Header -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+                <h1 class="fw-bold mb-1">العملاء</h1>
+                <p class="text-muted mb-0">Dashboard Financial</p>
+            </div>
+            <a href="add-client.html" class="btn btn-primary-custom rounded-pill px-4">
+                <i class="bi bi-plus-lg ms-2"></i>
+                إضافة عميل
+            </a>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar mb-4">
+            <div class="row g-3">
+                <div class="col-md-3">
+                    <div class="position-relative">
+                        <i class="bi bi-search position-absolute top-50 start-0 translate-middle-y ms-3 text-muted"></i>
+                        <input type="text" class="form-control ps-5" placeholder="بحث...">
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <select class="form-select">
+                        <option>المحافظة</option>
+                        <option>بني سويف</option>
+                        <option>القاهرة</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <select class="form-select">
+                        <option>المهنة</option>
+                        <option>مهندس</option>
+                        <option>طبيب</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <select class="form-select">
+                        <option>جهة العمل</option>
+                        <option>المحاجر</option>
+                        <option>مستشفى</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <div class="btn-group w-100" role="group">
+                        <button type="button"
+                            class="btn btn-sm bg-secondary-custom text-primary-custom fw-bold">الكل</button>
+                        <button type="button" class="btn btn-sm btn-light">نشط</button>
+                        <button type="button" class="btn btn-sm btn-light">غير نشط</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Clients Table -->
+        <div class="card">
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-hover mb-0">
+                        <thead class="bg-secondary-custom">
+                            <tr>
+                                <th class="text-end py-3">#</th>
+                                <th class="text-end">الكود</th>
+                                <th class="text-end">الاسم</th>
+                                <th class="text-end">المهنة</th>
+                                <th class="text-end">الجهة</th>
+                                <th class="text-end">الهاتف</th>
+                                <th class="text-center">انتهاء الاشتراك</th>
+                                <th class="text-start ps-4"></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="text-end text-muted fw-bold">1</td>
+                                <td class="text-end fw-bold">3564290</td>
+                                <td class="text-end fw-bold">محمد أحمد السيد</td>
+                                <td class="text-end">مهندس</td>
+                                <td class="text-end">المحاجر</td>
+                                <td class="text-end font-monospace small">01035644972</td>
+                                <td class="text-center text-primary-custom fw-bold">2026/12/31</td>
+                                <td class="text-start ps-4">
+                                    <div class="action-btn">
+                                        <button class="btn btn-sm btn-light me-1">
+                                            <i class="bi bi-pencil"></i>
+                                        </button>
+                                        <button class="btn btn-sm btn-light text-danger">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="text-end text-muted fw-bold">2</td>
+                                <td class="text-end fw-bold">3564291</td>
+                                <td class="text-end fw-bold">سارة محمود علي</td>
+                                <td class="text-end">طبيبة</td>
+                                <td class="text-end">مستشفى الجامعة</td>
+                                <td class="text-end font-monospace small">01123456789</td>
+                                <td class="text-center text-primary-custom fw-bold">2026/11/15</td>
+                                <td class="text-start ps-4">
+                                    <div class="action-btn">
+                                        <button class="btn btn-sm btn-light me-1">
+                                            <i class="bi bi-pencil"></i>
+                                        </button>
+                                        <button class="btn btn-sm btn-light text-danger">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="text-end text-muted fw-bold">3</td>
+                                <td class="text-end fw-bold">3564292</td>
+                                <td class="text-end fw-bold">عمر حسن إبراهيم</td>
+                                <td class="text-end">محاسب</td>
+                                <td class="text-end">شركة النور</td>
+                                <td class="text-end font-monospace small">01234567890</td>
+                                <td class="text-center text-primary-custom fw-bold">2027/01/20</td>
+                                <td class="text-start ps-4">
+                                    <div class="action-btn">
+                                        <button class="btn btn-sm btn-light me-1">
+                                            <i class="bi bi-pencil"></i>
+                                        </button>
+                                        <button class="btn btn-sm btn-light text-danger">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="text-end text-muted fw-bold">4</td>
+                                <td class="text-end fw-bold">3564293</td>
+                                <td class="text-end fw-bold">فاطمة عبدالله</td>
+                                <td class="text-end">مدرسة</td>
+                                <td class="text-end">مدرسة الأمل</td>
+                                <td class="text-end font-monospace small">01098765432</td>
+                                <td class="text-center text-danger fw-bold">2026/02/28</td>
+                                <td class="text-start ps-4">
+                                    <div class="action-btn">
+                                        <button class="btn btn-sm btn-light me-1">
+                                            <i class="bi bi-pencil"></i>
+                                        </button>
+                                        <button class="btn btn-sm btn-light text-danger">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="text-end text-muted fw-bold">5</td>
+                                <td class="text-end fw-bold">3564294</td>
+                                <td class="text-end fw-bold">أحمد محمود حسن</td>
+                                <td class="text-end">صيدلي</td>
+                                <td class="text-end">صيدلية الشفاء</td>
+                                <td class="text-end font-monospace small">01156789012</td>
+                                <td class="text-center text-primary-custom fw-bold">2026/09/10</td>
+                                <td class="text-start ps-4">
+                                    <div class="action-btn">
+                                        <button class="btn btn-sm btn-light me-1">
+                                            <i class="bi bi-pencil"></i>
+                                        </button>
+                                        <button class="btn btn-sm btn-light text-danger">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="text-end text-muted fw-bold">6</td>
+                                <td class="text-end fw-bold">3564295</td>
+                                <td class="text-end fw-bold">ليلى إبراهيم</td>
+                                <td class="text-end">محامية</td>
+                                <td class="text-end">مكتب العدالة</td>
+                                <td class="text-end font-monospace small">01267890123</td>
+                                <td class="text-center text-primary-custom fw-bold">2026/08/05</td>
+                                <td class="text-start ps-4">
+                                    <div class="action-btn">
+                                        <button class="btn btn-sm btn-light me-1">
+                                            <i class="bi bi-pencil"></i>
+                                        </button>
+                                        <button class="btn btn-sm btn-light text-danger">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
